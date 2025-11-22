@@ -1,0 +1,16 @@
+CREATE DATABASE clg;
+use clg;
+CREATE TABLE employes(
+	ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Salary INT NOT NULL
+);
+
+INSERT INTO employes VALUES(1, "ANIL", "IT", 25000);
+INSERT INTO employes VALUES(2, "AMRIT", "IT", 22000);
+INSERT INTO employes VALUES(3, "SUMIT", "CSE", 45000);
+INSERT INTO employes VALUES(4, "ARUN", "CSE", 30000);
+INSERT INTO employes VALUES(5, "RUIT", "CT", 45000);
+INSERT INTO employes VALUES(6, "Atul", "MECH", 30000);
+SELECT * FROM employes;
